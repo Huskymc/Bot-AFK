@@ -1,0 +1,199 @@
+15:36:38
+command
+Executing: plugin_command
+
+15:36:38
+command
+Plugin command sent: /reg
+
+15:36:38
+success
+Command completed: plugin_command
+
+15:36:38
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:36:40
+command
+Executing: plugin_command
+
+15:36:40
+command
+Plugin command sent: /reg
+
+15:36:40
+success
+Command completed: plugin_command
+
+15:36:40
+info
+Chat from LimboAuth: Please wait before next usage!
+
+15:36:41
+command
+Executing: plugin_command
+
+15:36:41
+command
+Plugin command sent: /reg
+
+15:36:41
+success
+Command completed: plugin_command
+
+15:36:41
+info
+Chat from LimboAuth: Please wait before next usage!
+
+15:36:45
+command
+Executing: plugin_command
+
+15:36:45
+command
+Plugin command sent: /login
+
+15:36:45
+success
+Command completed: plugin_command
+
+15:36:45
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:36:47
+info
+Anti-AFK: performed move_small
+
+15:36:51
+command
+Executing: plugin_command
+
+15:36:51
+command
+Plugin command sent: /reg
+
+15:36:51
+success
+Command completed: plugin_command
+
+15:36:51
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:37:17
+info
+Anti-AFK: performed move_small
+
+15:37:18
+error
+Bot was kicked: [object Object]
+
+15:37:18
+info
+Bot disconnected from server
+
+15:38:11
+info
+Connecting to ent-9.icehost.pl:30080...
+
+15:38:11
+info
+Anti-AFK started with 30s interval
+
+15:38:12
+success
+Successfully connected as AFKBot_001
+
+15:38:13
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:38:19
+command
+Executing: plugin_command
+
+15:38:19
+command
+Plugin command sent: /reg
+
+15:38:19
+success
+Command completed: plugin_command
+
+15:38:19
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:38:30
+command
+Executing: custom
+
+15:38:30
+error
+Command failed: Error: Unknown custom command: /reg
+
+15:38:41
+info
+Anti-AFK: performed jump
+
+15:39:11
+info
+Anti-AFK: performed jump
+
+15:39:12
+error
+Bot was kicked: [object Object]
+
+15:39:12
+info
+Bot disconnected from server
+
+15:39:24
+info
+Connecting to ent-9.icehost.pl:30080...
+
+15:39:24
+info
+Anti-AFK started with 30s interval
+
+15:39:25
+command
+Executing: plugin_command
+
+15:39:25
+error
+Command failed: TypeError: bot._client.chat is not a function
+
+15:39:25
+success
+Successfully connected as AFKBot_001
+
+15:39:25
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:39:29
+command
+Executing: plugin_command
+
+15:39:29
+command
+Plugin command sent: /reg
+
+15:39:29
+success
+Command completed: plugin_command
+
+15:39:29
+info
+Chat from LimboAuth: Please, register using /register <password> <repeat password>
+
+15:39:35
+command
+Executing: custom
+
+15:39:35
+error
+Command failed: Error: Unknown custom command: register
